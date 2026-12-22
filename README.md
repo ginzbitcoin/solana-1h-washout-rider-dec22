@@ -1,5 +1,9 @@
 # Solana 1H Washout Rider
 
+[![make.fun · u-bryanphan-solana-1h-bar-paper-8d67937f](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-8d67937f)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/ginzbitcoin/solana-1h-washout-rider-dec22/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-8d67937f)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/ginzbitcoin/solana-1h-washout-rider-dec22/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-8d67937f)
+
 Causal staged washout dip bot for hourly Solana bars, built for the
 [make.fun bounty](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f)
 "Solana 1H Bar Paper Sprint (Dec 22)".
